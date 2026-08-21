@@ -158,10 +158,11 @@ function App() {
         <div className="card success">
 
           <div className="success-title">
-            THANK YOU SIR!
+            SO THATS A YES!!!!
           </div>
 
           <p className="reason">
+            Thank you Sir!!
             We will remember this moment
             for the rest of our academic journey.
           </p>
